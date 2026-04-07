@@ -12,7 +12,7 @@ Il s'agit d'une duplication de la fenêtre PaySelection avec l'ajout de plusieur
 * LFR_PaySelectionExport : process qui va générer le fichier SEPA (ou tout autre type d'export)
 * LFR_PaySelectionCreatePayment : Création des règlements (hors acomptes) ; équivalent du WPayPrint.cmd_export()
 
-#System Configurator
+# System Configurator
 
 * LFR_PAYSELECTION_SEPA_INITIATOR_NAME : Nom de l’émetteur utilisé dans le fichier de virement SEPA (Initiator), sinon utilisation du nom de l'organisation ou de la société.
 * LFR_PAYSELECTION_SEPA_REMITTANCE_PREFIX : Préfixe ajouté au libellé des virements SEPA (Remittance Information), placé avant le contenu généré dynamiquement.
