@@ -14,6 +14,7 @@ Il s'agit d'une duplication de la fenêtre PaySelection avec l'ajout de plusieur
 
 # System Configurator
 
+* LFR_PAYSELECTION_SEPA_DEBTOR_NAME : Nom du débiteur (Dbtr > Nm) utilisé dans le fichier SEPA, correspondant au titulaire du compte débité, par défaut issu de l’organisation.
 * LFR_PAYSELECTION_SEPA_INITIATOR_NAME : Nom de l’émetteur utilisé dans le fichier de virement SEPA (Initiator), sinon utilisation du nom de l'organisation ou de la société.
 * LFR_PAYSELECTION_SEPA_REMITTANCE_PREFIX : Préfixe ajouté au libellé des virements SEPA (Remittance Information), placé avant le contenu généré dynamiquement.
 * LFR_PAYSELECTION_SEPA_REMITTANCE_TEMPLATE : Template du libellé SEPA avec variables (@...@) remplacées à partir des données facture (ex : @DocumentNo@, @DateInvoiced@).
